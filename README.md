@@ -2,8 +2,8 @@
 
 Code repository for the study:
 
-** Reliable Prostate Cancer Detection in Whole-Slide Images Under Clinical and 
-Laboratory Variability **
+**Reliable Prostate Cancer Detection in Whole-Slide Images Under Clinical and 
+Laboratory Variability**
 
 This repository provides the main implementation used for whole-slide image (WSI)-level prostate cancer diagnosis, pathology foundation model feature extraction, multiple-instance learning (MIL)-based classification, and auxiliary lesion localization.
 
